@@ -1,5 +1,5 @@
 # dream
-![神秘海报](docs/images/poster.png)
+![神秘海报](poster.png)
 
 2d指向点击demo，突发奇想
 【文案、流程、地图设计：本人】
